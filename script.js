@@ -30,11 +30,11 @@ document.addEventListener('DOMContentLoaded', function() {
       const header = document.querySelector('.hero-header');
       const scrolled = window.pageYOffset;
       
-      if (scrolled > 100) {
+      /* if (scrolled > 100) {
           header.style.background = 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)';
       } else {
           header.style.background = 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)';
-      }
+      } */
   });
 
   // 부드러운 스크롤 효과
